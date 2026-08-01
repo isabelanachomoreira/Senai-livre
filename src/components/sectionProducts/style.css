@@ -1,0 +1,26 @@
+.section-products{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    align-items: center;
+    background-color: #1A1A1A;
+    padding: 60px 0;
+}
+
+.section-products h2{
+    font-size: 35px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #fff;
+}
+
+.section-products h2 span{
+    color: #e30613;
+}
+
+.container-products{
+    display: grid;
+    grid-template-columns: repeat(4, minmax(200px, 1fr));
+    justify-content: center;
+    gap: 25px;
+    
+}

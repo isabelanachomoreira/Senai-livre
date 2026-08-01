@@ -1,0 +1,55 @@
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    background-color: #0e0e0e;
+    padding: 80px 0;  
+}
+
+.content-main{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    color: #fff;
+}
+
+.content-main h1{
+    font-size: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    width: 587px;
+}
+
+h1 span {
+    color: #e30613;
+}
+
+.content-main p{
+    font-size: 20px;
+    color: #fff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.content-main nav{
+    display: flex;
+    gap: 20px;
+}
+
+.btn-primary, .btn-secondary {
+    padding: 15px 20px;
+    border-radius: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    font-weight: 600px;
+}
+
+.btn-primary{
+    background-color: #e30613;
+    color: #fff;
+    
+}
+
+.btn-secondary{
+    border: 1px solid #e30613;
+    color: #e30613;
+}
